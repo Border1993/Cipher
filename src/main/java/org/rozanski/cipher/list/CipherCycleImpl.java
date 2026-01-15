@@ -2,9 +2,6 @@ package org.rozanski.cipher.list;
 
 import java.util.List;
 
-/**
- * Cycle of elements for cipher. Effectively a bidirectional cyclic list.
- */
 class CipherCycleImpl implements CipherCycle {
     private int size = 0;
     private Node firstElementInCycle = null;
