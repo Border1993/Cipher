@@ -4,12 +4,13 @@ This project implements cesar cipher with user defined character.
 It was implemented as a showcase of skill and most likely does not have any real world application.
 
 Technologies used:
-- Gradle wrapper
+- Java 17
 - Groovy 4.0
+- Gradle wrapper
 - Spock
 
 ### Build prerequisites
-
+- JDK 17
 - Groovy 4.0 compatible JDK - OpenJDK 17 recommended.
 
 ### Build
